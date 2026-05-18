@@ -1,0 +1,8 @@
+{
+  "name": "Culture Gap Solution",
+  "description": "지역 문화 인프라 격차와 청년 디지털 문화 소비의 관계 분석 연구 프로젝트",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
